@@ -135,7 +135,7 @@ export default function LoginPage() {
           alt=""
           aria-hidden="true"
           draggable={false}
-          className="pointer-events-none absolute left-1/2 top-0 z-0 w-[560px] max-w-none -translate-x-1/2 select-none sm:w-[680px] xl:w-[760px]"
+          className="pointer-events-none absolute right-0 top-0 z-0 w-[560px] max-w-none select-none sm:w-[680px] xl:w-[760px]"
         />
 
         {/* Mobile logo */}
